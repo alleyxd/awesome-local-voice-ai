@@ -74,6 +74,8 @@ Every entry is open source and checked by hand. Each section starts with where t
 - [OmniVoice](https://github.com/k2-fsa/OmniVoice) - Zero-shot voice cloning TTS from the k2-fsa (next-gen Kaldi) team, covering more than 600 languages.
 - [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) - Streams text to speech as it is generated, with many engines behind one API.
 - [Ito](https://github.com/lokutor-ai/ito) - Streaming English TTS that runs on an ESP32-S3 microcontroller with no cloud: 3.3M parameters, two voices, a 125 ms first chunk. Phonemization runs on the host. GPL-3.0 code; the weights are non-commercial (CC BY-NC-SA 4.0, gated).
+- [tiny-voca](https://github.com/n4ze3m/tiny-voca) - 4.5M-parameter English TTS with two voices, about 70x real time on four CPU threads, with ONNX and in-browser builds. Code, weights and training data are open (Apache-2.0 code and weights).
+- [sanoTTS](https://github.com/Ampixa/sanoTTS) - Family of tiny TTS voices (294k to 2.3M parameters) in 16 languages, real-time on a $3 ESP32-S3 or in the browser. GPL-3.0, MIT inference runtime.
 
 ## Voice activity, wake words and speakers
 
