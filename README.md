@@ -62,6 +62,7 @@ Every entry is open source and checked by hand. Each section starts with where t
 - [Fish Speech](https://github.com/fishaudio/fish-speech) - Multilingual TTS and voice cloning with high quality from short references.
 - [CosyVoice](https://github.com/QwenAudio/CosyVoice) - Multilingual TTS with streaming output and voice cloning.
 - [dots.tts](https://github.com/studio-dots-ai/dots.tts) - 2B continuous autoregressive TTS with voice cloning, streaming output and a variant for instruction-based speech editing.
+- [VoxMel](https://github.com/VoxDance-Lab/VoxMel) - Zero-shot voice cloning TTS for English and Chinese (0.6B and 0.3B) that models mel-spectrograms directly, with no audio tokenizer. Runs on CUDA, Apple Silicon or CPU, with a community MLX port. Apache-2.0, with a technical report.
 - [Piper](https://github.com/OHF-Voice/piper1-gpl) - Fast, lightweight TTS that runs well on a Raspberry Pi, used by Home Assistant.
 - [Coqui TTS](https://github.com/idiap/coqui-ai-TTS) - Maintained fork of the Coqui toolkit with many models, including XTTS voice cloning.
 - [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) - Few-shot voice cloning: train a usable voice from about a minute of audio, with a web UI.
