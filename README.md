@@ -55,6 +55,7 @@ Every entry is open source and checked by hand. Each section starts with where t
 ## Text to speech
 
 - [Kokoro](https://github.com/hexgrad/kokoro) - 82M-parameter model with natural speech, small enough to run beside an LLM on one GPU or on a CPU. Good default.
+- [声韵工坊 AI Audio Studio](https://github.com/sunorz/ai-audio-studio) - Chinese voiceover studio that runs Kokoro-82M Chinese entirely in the browser (WebGPU/WASM): 5 voices, multi-character timeline, pronunciation correction, WAV export, no sign-up or API key. [Live demo](https://sunorz.github.io/ai-audio-studio/).
 - [MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano) - 100M-parameter multilingual TTS with voice cloning that runs in real time on a CPU, with an ONNX build.
 - [Audio8 TTS](https://github.com/Edge0-AI/Audio8_TTS) - Compact zero-shot voice cloning models in 0.6B and 0.1B sizes, with the 0.6B covering 23 languages.
 - [Chatterbox](https://github.com/resemble-ai/chatterbox) - Expressive TTS with zero-shot voice cloning and emotion control.
