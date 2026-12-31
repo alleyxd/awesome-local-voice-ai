@@ -50,6 +50,7 @@ Every entry is open source and checked by hand. Each section starts with where t
 - [HEX](https://github.com/anomalyco/hex) - Local dictation app in Rust: hold a shortcut, speak, and the text is pasted into any app. On-device models, macOS first.
 - [BetterWispr](https://github.com/opennookorg/betterwispr) - Hold-to-talk dictation for macOS that transcribes on device with Whisper, Parakeet or Apple speech and types into any app.
 - [yogurt](https://github.com/FrigadeHQ/yogurt) - Meeting recorder that transcribes and summarizes microphone and call audio on your own machine, with speaker names from Zoom, Teams and Meet.
+- [VoxtMini](https://github.com/hehehai/VoxtMini) - Dictation app for macOS that types cleaned-up text at the cursor in any app, with separate translate and rewrite shortcuts. On-device speech models by default, for English, Chinese and Japanese.
 - [WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit) - Real-time local speech to text built on streaming research (SimulStreaming, WhisperStreaming), with speaker diarization and an OpenAI-compatible API.
 
 ## Text to speech
