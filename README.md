@@ -77,6 +77,7 @@ Every entry is open source and checked by hand. Each section starts with where t
 - [Ito](https://github.com/lokutor-ai/ito) - Streaming English TTS that runs on an ESP32-S3 microcontroller with no cloud: 3.3M parameters, two voices, a 125 ms first chunk. Phonemization runs on the host. GPL-3.0 code; the weights are non-commercial (CC BY-NC-SA 4.0, gated).
 - [tiny-voca](https://github.com/n4ze3m/tiny-voca) - 4.5M-parameter English TTS with two voices, about 70x real time on four CPU threads, with ONNX and in-browser builds. Code, weights and training data are open (Apache-2.0 code and weights).
 - [sanoTTS](https://github.com/Ampixa/sanoTTS) - Family of tiny TTS voices (294k to 2.3M parameters) in 16 languages, real-time on a $3 ESP32-S3 or in the browser. GPL-3.0, MIT inference runtime.
+- [Drama Studio](https://github.com/maralski/drama-studio) - Local text-to-speech studio for Apple silicon Macs. Assign voices to characters, check the spoken words against the script and redo individual lines. Ming downloads 3 GB and Drama 3 downloads 43 GB.
 
 ## Voice activity, wake words and speakers
 
